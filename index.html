@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
 <meta name="google-site-verification" content="1E8gOP3OOW37pmphftk4sbqSGvMShRIIvoMNYDrOSKg" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -435,6 +436,18 @@
     gap:1rem;
     background:var(--panel);
   }
+
+  /* ---------- frequently asked questions ---------- */
+  .faq-section{padding-top:7rem;padding-bottom:7rem;border-top:1px solid var(--line);}
+  .faq-intro{max-width:760px;color:var(--ink-dim);line-height:1.7;margin-top:1.2rem;}
+  .faq-list{margin-top:3rem;border-top:1px solid var(--line);}
+  .faq-item{border-bottom:1px solid var(--line);padding:1.5rem 0;}
+  .faq-item h3{font-size:1.08rem;font-weight:500;line-height:1.5;color:var(--ink);margin-bottom:.75rem;}
+  .faq-item p{font-size:.94rem;line-height:1.75;color:var(--ink-dim);max-width:85ch;}
+  .faq-cta{margin-top:2rem;display:inline-flex;align-items:center;gap:.6rem;color:var(--cyan);font-size:.82rem;}
+  .faq-cta:hover{opacity:.8;}
+  @media(max-width:640px){.faq-section{padding:5rem 1.25rem}.faq-item{padding:1.25rem 0}}
+
 </style>
 
 <!-- Meta Pixel Code -->
@@ -454,6 +467,56 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=2814828405560100&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+
+<!-- FAQ structured data: keep answers aligned with the visible FAQ section. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Google Business Profile (GBP) optimization cost in Mira Road and Mumbai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our Google Business Profile listing, verification, and optimization package starts at ₹6,000. Ongoing monitoring is available separately at ₹4,000 per week or ₹16,000 per month. The scope and schedule are confirmed before work begins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included in the ₹8,999 Digital Growth Package?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our promotional Digital Growth Package is ₹8,999 (standard price ₹10,999), subject to the current offer and eligibility. It includes targeted Meta Ads support and 7 days of focused Google Business Profile local SEO work. Contact our team to confirm the current offer, campaign scope, and any applicable promo code."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does DiGi World Universe recommend Click-to-WhatsApp Meta Ads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Click-to-WhatsApp ads let interested people start a conversation with your business in one tap. This reduces the steps between seeing an ad and making an inquiry. Results depend on the offer, audience, creative, budget, and follow-up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does Local SEO and Google Business Profile optimization take to show results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Profile updates and improvements may become visible within a few days after Google processes them. Progress in local search and Google Maps varies by competition, location, profile quality, reviews, and ongoing activity. Reaching prominent local rankings is not guaranteed and may take several weeks or longer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much do websites and custom business apps cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our website pricing starts at ₹5,000 for a basic website and ₹10,000 for an advanced website. E-commerce websites start at ₹45,000. Custom business apps start at ₹40,000–₹45,000, depending on the features and workflow required. Final pricing is confirmed after understanding the project scope."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -618,6 +681,37 @@ src="https://www.facebook.com/tr?id=2814828405560100&ev=PageView&noscript=1"
           <div class="lbl mono">CUSTOM STRATEGIES</div>
         </div>
       </div>
+    </section>
+
+
+    <section id="agency-faq" class="faq-section">
+      <div class="eyebrow mono">HELP CENTRE</div>
+      <h2 class="display">Frequently asked questions.</h2>
+      <p class="faq-intro">Clear answers about our Google Business Profile, digital growth, advertising, Local SEO, website, and custom app services.</p>
+
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>How much does Google Business Profile (GBP) optimization cost in Mira Road and Mumbai?</h3>
+          <p>Our Google Business Profile listing, verification, and optimization package starts at ₹6,000. Ongoing monitoring is available separately at ₹4,000 per week or ₹16,000 per month. The scope and schedule are confirmed before work begins.</p>
+        </article>
+        <article class="faq-item">
+          <h3>What is included in the ₹8,999 Digital Growth Package?</h3>
+          <p>Our promotional Digital Growth Package is ₹8,999 (standard price ₹10,999), subject to the current offer and eligibility. It includes targeted Meta Ads support and 7 days of focused Google Business Profile local SEO work. Contact our team to confirm the current offer, campaign scope, and any applicable promo code.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Why does DiGi World Universe recommend Click-to-WhatsApp Meta Ads?</h3>
+          <p>Click-to-WhatsApp ads let interested people start a conversation with your business in one tap. This reduces the steps between seeing an ad and making an inquiry. Results depend on the offer, audience, creative, budget, and follow-up.</p>
+        </article>
+        <article class="faq-item">
+          <h3>How long does Local SEO and Google Business Profile optimization take to show results?</h3>
+          <p>Profile updates and improvements may become visible within a few days after Google processes them. Progress in local search and Google Maps varies by competition, location, profile quality, reviews, and ongoing activity. Reaching prominent local rankings is not guaranteed and may take several weeks or longer.</p>
+        </article>
+        <article class="faq-item">
+          <h3>How much do websites and custom business apps cost?</h3>
+          <p>Our website pricing starts at ₹5,000 for a basic website and ₹10,000 for an advanced website. E-commerce websites start at ₹45,000. Custom business apps start at ₹40,000–₹45,000, depending on the features and workflow required. Final pricing is confirmed after understanding the project scope.</p>
+        </article>
+      </div>
+      <a class="faq-cta mono" href="https://wa.me/917304784432?text=Hi%20DiGi%20World%20Universe%2C%20I%20have%20a%20question%20about%20your%20services." target="_blank" rel="noopener noreferrer">ASK US ON WHATSAPP ↗</a>
     </section>
 
     <section id="contact" class="cta">
